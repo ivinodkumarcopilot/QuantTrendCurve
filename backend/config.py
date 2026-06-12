@@ -5,13 +5,6 @@ from pathlib import Path
 # Project paths -------------------------------------------------------------
 BACKEND_DIR = Path(__file__).resolve().parent
 PROJECT_DIR = BACKEND_DIR.parent
-# DATA_DIR can be overridden with QTC_DATA_DIR (useful when the project lives on
-# a network/virtual filesystem that doesn't fully support SQLite locking).
-DATA_DIR = Path(os.environ.get("QTC_DATA_DIR", PROJECT_DIR / "data"))
-DATA_DIR.mkdir(parents=True, exist_ok=True)
-
-DB_PATH = Path(os.environ.get("QTC_DB_PATH", DATA_DIR / "quanttrend.db"))
-UNIVERSE_CACHE = DATA_DIR / "universe.json"
 
 # Turso cloud database (optional) ------------------------------------------
 # When TURSO_DATABASE_URL and TURSO_AUTH_TOKEN are present, db.py connects to
@@ -19,6 +12,20 @@ UNIVERSE_CACHE = DATA_DIR / "universe.json"
 TURSO_DATABASE_URL = os.environ.get("TURSO_DATABASE_URL")
 TURSO_AUTH_TOKEN = os.environ.get("TURSO_AUTH_TOKEN")
 USE_TURSO = bool(TURSO_DATABASE_URL and TURSO_AUTH_TOKEN)
+
+# DATA_DIR can be overridden with QTC_DATA_DIR (useful when the project lives on
+# a network/virtual filesystem that doesn't fully support SQLite locking).
+DATA_DIR = Path(os.environ.get("QTC_DATA_DIR", PROJECT_DIR / "data"))
+# Only create data dir when using local SQLite (Turso doesn't need it).
+# On read-only filesystems (Vercel), skip directory creation.
+if not USE_TURSO:
+    try:
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
+    except OSError:
+        pass
+
+DB_PATH = Path(os.environ.get("QTC_DB_PATH", DATA_DIR / "quanttrend.db"))
+UNIVERSE_CACHE = DATA_DIR / "universe.json"
 
 # Official NSE / NIFTY index constituent files ------------------------------
 NIFTY_INDEX_FILES = {
