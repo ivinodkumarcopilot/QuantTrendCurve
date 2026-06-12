@@ -1,0 +1,9 @@
+backend/.venv
+data
+node_modules
+src-tauri
+.vercel-tmp
+pinescript
+*.db
+*.db-shm
+*.db-wal

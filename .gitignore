@@ -19,3 +19,5 @@ src-tauri/icons/
 
 # OS
 .DS_Store
+.vercel
+.env*
