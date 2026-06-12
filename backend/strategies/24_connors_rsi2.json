@@ -1,0 +1,23 @@
+{
+  "id": "connors_rsi2",
+  "name": "Connors RSI(2) Mean Reversion",
+  "category": "Mean Reversion",
+  "weight": 1.0,
+  "demo": false,
+  "documentation": "## Connors RSI(2) Mean Reversion\n\nA classic short-term mean-reversion setup (Larry Connors): buy a brief oversold dip **inside a longer-term uptrend**, expecting a bounce.\n\n- 🟢 **Green (buy setup)** — price is above its **200-day SMA** (long-term uptrend) **and** the **2-period RSI is below 10** (sharply oversold short-term). The classic Connors long entry.\n- 🔴 **Red (bearish mirror)** — price is below its 200-day SMA (downtrend) **and** 2-period RSI is above 90 (overbought bounce). The short-side analogue.\n- 🔵 **Blue** — neither. The box shows the current RSI(2).\n\n**Displayed value:** the 2-period RSI (0–100).\n\n**Classic trade management (for backtesting):** enter on the green setup, then **exit when price closes back above its 5-day SMA** (the short-term mean) — no fixed target. This is a high-win-rate / small-edge style: many small wins, occasional larger losses, so it lives or dies on the exit discipline.\n\nDaily timeframe. Tunable via the RSI period and the 200/5-day averages.",
+  "display": { "indicator": "rsi", "period": 2 },
+  "signal": {
+    "green": {
+      "all": [
+        { "left": { "indicator": "close" }, "op": ">", "right": { "indicator": "sma", "period": 200 } },
+        { "left": { "indicator": "rsi", "period": 2 }, "op": "<", "right": { "value": 10 } }
+      ]
+    },
+    "red": {
+      "all": [
+        { "left": { "indicator": "close" }, "op": "<", "right": { "indicator": "sma", "period": 200 } },
+        { "left": { "indicator": "rsi", "period": 2 }, "op": ">", "right": { "value": 90 } }
+      ]
+    }
+  }
+}

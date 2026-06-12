@@ -1,0 +1,102 @@
+//@version=6
+// QuantTrendCurve - Strategy 4 BACKTEST: StochRSI Double Top / Bottom
+// GREEN = BUY (enter long), RED = SELL (close long; optionally go short).
+// Same logic as the scanner's "StochRSI Double Top/Bottom" column. Use DAILY timeframe.
+strategy("QTC StochRSI Double T/B - Backtest", shorttitle="QTC Dbl T/B Strat",
+     overlay=true, initial_capital=100000,
+     default_qty_type=strategy.percent_of_equity, default_qty_value=100,
+     commission_type=strategy.commission.percent, commission_value=0.05,
+     slippage=2, pyramiding=0, calc_on_every_tick=false)
+
+// ---------------- Inputs ----------------
+lenRSI    = input.int(14, "RSI Length", group="Stochastic RSI")
+lenStoch  = input.int(14, "Stochastic Length", group="Stochastic RSI")
+smoothK   = input.int(3,  "%K Smoothing", group="Stochastic RSI")
+smoothD   = input.int(3,  "%D Smoothing", group="Stochastic RSI")
+
+win       = input.int(20, "Pattern window (bars)", group="Double pattern")
+recent    = input.int(5,  "Recency: pattern within last N bars", group="Double pattern")
+depthTol  = input.float(18.0, "Depth tolerance", group="Double pattern")
+sep       = input.float(5.0,  "Separation", group="Double pattern")
+
+emaFastLen = input.int(9,  "EMA fast", group="Trend filter")
+emaSlowLen = input.int(21, "EMA slow", group="Trend filter")
+slopeLb    = input.int(5,  "Slope lookback (bars)", group="Trend filter")
+
+allowShort = input.bool(false, "Allow short on RED (otherwise just exit long)", group="Trades")
+useStop    = input.bool(false, "Use stop-loss / take-profit", group="Risk")
+slPct      = input.float(8.0, "Stop-loss %", group="Risk")
+tpPct      = input.float(20.0, "Take-profit %", group="Risk")
+startDate  = input.time(timestamp("2018-01-01"), "Backtest start", group="Trades")
+
+// ---------------- Stochastic RSI ----------------
+rsi1 = ta.rsi(close, lenRSI)
+k = ta.sma(ta.stoch(rsi1, rsi1, rsi1, lenStoch), smoothK)
+d = ta.sma(k, smoothD)
+
+// ---------------- EMAs + slope (degrees) ----------------
+emaFast = ta.ema(close, emaFastLen)
+emaSlow = ta.ema(close, emaSlowLen)
+pctPerBar = na(emaFast[slopeLb]) or emaFast == 0 ? na : (emaFast - emaFast[slopeLb]) / slopeLb / emaFast * 100.0
+slopeDeg  = math.todegrees(math.atan(pctPerBar))
+
+// ---------------- Extrema on %K ----------------
+isTrough(int j) => not na(k[j]) and not na(k[j+1]) and not na(k[j-1]) and k[j] < k[j+1] and k[j] < k[j-1]
+isPeak(int j)   => not na(k[j]) and not na(k[j+1]) and not na(k[j-1]) and k[j] > k[j+1] and k[j] > k[j-1]
+
+detectDoubleBottom() =>
+    found = false
+    for t2 = 1 to recent
+        if not found and isTrough(t2)
+            for t1 = t2 + 1 to win - 1
+                if not found and isTrough(t1)
+                    if math.abs(k[t1] - k[t2]) <= depthTol
+                        pk = k[t2]
+                        for m = t2 to t1
+                            pk := math.max(pk, k[m])
+                        if pk - math.max(k[t1], k[t2]) >= sep
+                            found := true
+    found
+
+detectDoubleTop() =>
+    found = false
+    for p2 = 1 to recent
+        if not found and isPeak(p2)
+            for p1 = p2 + 1 to win - 1
+                if not found and isPeak(p1)
+                    if math.abs(k[p1] - k[p2]) <= depthTol
+                        tr = k[p2]
+                        for m = p2 to p1
+                            tr := math.min(tr, k[m])
+                        if math.min(k[p1], k[p2]) - tr >= sep
+                            found := true
+    found
+
+dblBottom = detectDoubleBottom()
+dblTop    = detectDoubleTop()
+
+isGreen = dblBottom and emaFast > emaSlow and not na(slopeDeg) and slopeDeg > 0
+isRed   = dblTop    and emaFast < emaSlow and not na(slopeDeg) and slopeDeg < 0
+
+inWindow = time >= startDate
+
+// ---------------- Orders ----------------
+if inWindow and isGreen
+    strategy.entry("Long", strategy.long)
+
+if inWindow and isRed
+    if allowShort
+        strategy.entry("Short", strategy.short)
+    else
+        strategy.close("Long")
+
+// Optional SL/TP on the long side
+if useStop and strategy.position_size > 0
+    avg = strategy.position_avg_price
+    strategy.exit("Long Exit", from_entry="Long", stop=avg * (1 - slPct/100.0), limit=avg * (1 + tpPct/100.0))
+
+// ---------------- Visuals ----------------
+plot(emaFast, "EMA 9", color=color.new(color.orange, 0))
+plot(emaSlow, "EMA 21", color=color.new(color.purple, 0))
+plotshape(isGreen, title="BUY", style=shape.triangleup,   location=location.belowbar, color=color.new(color.green,0), size=size.small, text="BUY")
+plotshape(isRed,   title="SELL", style=shape.triangledown, location=location.abovebar, color=color.new(color.red,0),   size=size.small, text="SELL")

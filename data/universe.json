@@ -1,0 +1,2150 @@
+{
+  "generated_at": 1781202182,
+  "count": 204,
+  "stocks": [
+    {
+      "symbol": "360ONE",
+      "yahoo_ticker": "360ONE.NS",
+      "company_name": "360 ONE WAM Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE466L01038",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ABB",
+      "yahoo_ticker": "ABB.NS",
+      "company_name": "ABB India Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE117A01022",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "APLAPOLLO",
+      "yahoo_ticker": "APLAPOLLO.NS",
+      "company_name": "APL Apollo Tubes Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE702C01027",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "AUBANK",
+      "yahoo_ticker": "AUBANK.NS",
+      "company_name": "AU Small Finance Bank Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE949L01017",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "yahoo_ticker": "ADANIENSOL.NS",
+      "company_name": "Adani Energy Solutions Ltd.",
+      "industry": "Power",
+      "isin": "INE931S01010",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ADANIENT",
+      "yahoo_ticker": "ADANIENT.NS",
+      "company_name": "Adani Enterprises Ltd.",
+      "industry": "Metals & Mining",
+      "isin": "INE423A01024",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "yahoo_ticker": "ADANIGREEN.NS",
+      "company_name": "Adani Green Energy Ltd.",
+      "industry": "Power",
+      "isin": "INE364U01010",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "yahoo_ticker": "ADANIPORTS.NS",
+      "company_name": "Adani Ports and Special Economic Zone Ltd.",
+      "industry": "Services",
+      "isin": "INE742F01042",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "yahoo_ticker": "ADANIPOWER.NS",
+      "company_name": "Adani Power Ltd.",
+      "industry": "Power",
+      "isin": "INE814H01029",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ATGL",
+      "yahoo_ticker": "ATGL.NS",
+      "company_name": "Adani Total Gas Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "INE399L01023",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "yahoo_ticker": "ABCAPITAL.NS",
+      "company_name": "Aditya Birla Capital Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE674K01013",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ALKEM",
+      "yahoo_ticker": "ALKEM.NS",
+      "company_name": "Alkem Laboratories Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE540L01014",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "yahoo_ticker": "AMBUJACEM.NS",
+      "company_name": "Ambuja Cements Ltd.",
+      "industry": "Construction Materials",
+      "isin": "INE079A01024",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "yahoo_ticker": "APOLLOHOSP.NS",
+      "company_name": "Apollo Hospitals Enterprise Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE437A01024",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "yahoo_ticker": "ASHOKLEY.NS",
+      "company_name": "Ashok Leyland Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE208A01029",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "yahoo_ticker": "ASIANPAINT.NS",
+      "company_name": "Asian Paints Ltd.",
+      "industry": "Consumer Durables",
+      "isin": "INE021A01026",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ASTRAL",
+      "yahoo_ticker": "ASTRAL.NS",
+      "company_name": "Astral Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE006I01046",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "yahoo_ticker": "AUROPHARMA.NS",
+      "company_name": "Aurobindo Pharma Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE406A01037",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "DMART",
+      "yahoo_ticker": "DMART.NS",
+      "company_name": "Avenue Supermarts Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE192R01011",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "AXISBANK",
+      "yahoo_ticker": "AXISBANK.NS",
+      "company_name": "Axis Bank Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE238A01034",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BSE",
+      "yahoo_ticker": "BSE.NS",
+      "company_name": "BSE Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE118H01025",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "yahoo_ticker": "BAJAJ-AUTO.NS",
+      "company_name": "Bajaj Auto Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE917I01010",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "yahoo_ticker": "BAJFINANCE.NS",
+      "company_name": "Bajaj Finance Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE296A01032",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "yahoo_ticker": "BAJAJFINSV.NS",
+      "company_name": "Bajaj Finserv Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE918I01026",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BAJAJHLDNG",
+      "yahoo_ticker": "BAJAJHLDNG.NS",
+      "company_name": "Bajaj Holdings & Investment Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE118A01012",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BANKBARODA",
+      "yahoo_ticker": "BANKBARODA.NS",
+      "company_name": "Bank of Baroda",
+      "industry": "Financial Services",
+      "isin": "INE028A01039",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BANKINDIA",
+      "yahoo_ticker": "BANKINDIA.NS",
+      "company_name": "Bank of India",
+      "industry": "Financial Services",
+      "isin": "INE084A01016",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BDL",
+      "yahoo_ticker": "BDL.NS",
+      "company_name": "Bharat Dynamics Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE171Z01026",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BEL",
+      "yahoo_ticker": "BEL.NS",
+      "company_name": "Bharat Electronics Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE263A01024",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BHARATFORG",
+      "yahoo_ticker": "BHARATFORG.NS",
+      "company_name": "Bharat Forge Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE465A01025",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BHEL",
+      "yahoo_ticker": "BHEL.NS",
+      "company_name": "Bharat Heavy Electricals Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE257A01026",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BPCL",
+      "yahoo_ticker": "BPCL.NS",
+      "company_name": "Bharat Petroleum Corporation Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "INE029A01011",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "yahoo_ticker": "BHARTIARTL.NS",
+      "company_name": "Bharti Airtel Ltd.",
+      "industry": "Telecommunication",
+      "isin": "INE397D01024",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "GROWW",
+      "yahoo_ticker": "GROWW.NS",
+      "company_name": "Billionbrains Garage Ventures Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE0HOQ01053",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BIOCON",
+      "yahoo_ticker": "BIOCON.NS",
+      "company_name": "Biocon Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE376G01013",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "yahoo_ticker": "BLUESTARCO.NS",
+      "company_name": "Blue Star Ltd.",
+      "industry": "Consumer Durables",
+      "isin": "INE472A01039",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "yahoo_ticker": "BOSCHLTD.NS",
+      "company_name": "Bosch Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE323A01026",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "yahoo_ticker": "BRITANNIA.NS",
+      "company_name": "Britannia Industries Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE216A01030",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "CGPOWER",
+      "yahoo_ticker": "CGPOWER.NS",
+      "company_name": "CG Power and Industrial Solutions Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE067A01029",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "CANBK",
+      "yahoo_ticker": "CANBK.NS",
+      "company_name": "Canara Bank",
+      "industry": "Financial Services",
+      "isin": "INE476A01022",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "yahoo_ticker": "CHOLAFIN.NS",
+      "company_name": "Cholamandalam Investment and Finance Company Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE121A01024",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "CIPLA",
+      "yahoo_ticker": "CIPLA.NS",
+      "company_name": "Cipla Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE059A01026",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "COALINDIA",
+      "yahoo_ticker": "COALINDIA.NS",
+      "company_name": "Coal India Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "INE522F01014",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "COCHINSHIP",
+      "yahoo_ticker": "COCHINSHIP.NS",
+      "company_name": "Cochin Shipyard Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE704P01025",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "COFORGE",
+      "yahoo_ticker": "COFORGE.NS",
+      "company_name": "Coforge Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE591G01025",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "COLPAL",
+      "yahoo_ticker": "COLPAL.NS",
+      "company_name": "Colgate Palmolive (India) Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE259A01022",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "CONCOR",
+      "yahoo_ticker": "CONCOR.NS",
+      "company_name": "Container Corporation of India Ltd.",
+      "industry": "Services",
+      "isin": "INE111A01025",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "COROMANDEL",
+      "yahoo_ticker": "COROMANDEL.NS",
+      "company_name": "Coromandel International Ltd.",
+      "industry": "Chemicals",
+      "isin": "INE169A01031",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "CUMMINSIND",
+      "yahoo_ticker": "CUMMINSIND.NS",
+      "company_name": "Cummins India Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE298A01020",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "DLF",
+      "yahoo_ticker": "DLF.NS",
+      "company_name": "DLF Ltd.",
+      "industry": "Realty",
+      "isin": "INE271C01023",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "DABUR",
+      "yahoo_ticker": "DABUR.NS",
+      "company_name": "Dabur India Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE016A01026",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "yahoo_ticker": "DIVISLAB.NS",
+      "company_name": "Divi's Laboratories Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE361B01024",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "DIXON",
+      "yahoo_ticker": "DIXON.NS",
+      "company_name": "Dixon Technologies (India) Ltd.",
+      "industry": "Consumer Durables",
+      "isin": "INE935N01020",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "DRREDDY",
+      "yahoo_ticker": "DRREDDY.NS",
+      "company_name": "Dr. Reddy's Laboratories Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE089A01031",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "DUMMYVEDL1",
+      "yahoo_ticker": "DUMMYVEDL1.NS",
+      "company_name": "Dummy Vedanta Ltd. 1",
+      "industry": "Metals & Mining",
+      "isin": "DU1205A01025",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "DUMMYVEDL2",
+      "yahoo_ticker": "DUMMYVEDL2.NS",
+      "company_name": "Dummy Vedanta Ltd. 2",
+      "industry": "Power",
+      "isin": "DU2205A01025",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "DUMMYVEDL3",
+      "yahoo_ticker": "DUMMYVEDL3.NS",
+      "company_name": "Dummy Vedanta Ltd. 3",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "DU3205A01025",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "DUMMYVEDL4",
+      "yahoo_ticker": "DUMMYVEDL4.NS",
+      "company_name": "Dummy Vedanta Ltd. 4",
+      "industry": "Metals & Mining",
+      "isin": "DU4205A01025",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "yahoo_ticker": "EICHERMOT.NS",
+      "company_name": "Eicher Motors Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE066A01021",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ETERNAL",
+      "yahoo_ticker": "ETERNAL.NS",
+      "company_name": "Eternal Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE758T01015",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "EXIDEIND",
+      "yahoo_ticker": "EXIDEIND.NS",
+      "company_name": "Exide Industries Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE302A01020",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "NYKAA",
+      "yahoo_ticker": "NYKAA.NS",
+      "company_name": "FSN E-Commerce Ventures Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE388Y01029",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "yahoo_ticker": "FEDERALBNK.NS",
+      "company_name": "Federal Bank Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE171A01029",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "FORTIS",
+      "yahoo_ticker": "FORTIS.NS",
+      "company_name": "Fortis Healthcare Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE061F01013",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "GAIL",
+      "yahoo_ticker": "GAIL.NS",
+      "company_name": "GAIL (India) Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "INE129A01019",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "GVT&D",
+      "yahoo_ticker": "GVT&D.NS",
+      "company_name": "GE Vernova T&D India Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE200A01026",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "yahoo_ticker": "GMRAIRPORT.NS",
+      "company_name": "GMR Airports Ltd.",
+      "industry": "Services",
+      "isin": "INE776C01039",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "GLENMARK",
+      "yahoo_ticker": "GLENMARK.NS",
+      "company_name": "Glenmark Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE935A01035",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "yahoo_ticker": "GODFRYPHLP.NS",
+      "company_name": "Godfrey Phillips India Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE260B01028",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "GODREJCP",
+      "yahoo_ticker": "GODREJCP.NS",
+      "company_name": "Godrej Consumer Products Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE102D01028",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "GODREJPROP",
+      "yahoo_ticker": "GODREJPROP.NS",
+      "company_name": "Godrej Properties Ltd.",
+      "industry": "Realty",
+      "isin": "INE484J01027",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "yahoo_ticker": "GRASIM.NS",
+      "company_name": "Grasim Industries Ltd.",
+      "industry": "Construction Materials",
+      "isin": "INE047A01021",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HCLTECH",
+      "yahoo_ticker": "HCLTECH.NS",
+      "company_name": "HCL Technologies Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE860A01027",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HDFCAMC",
+      "yahoo_ticker": "HDFCAMC.NS",
+      "company_name": "HDFC Asset Management Company Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE127D01025",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "yahoo_ticker": "HDFCBANK.NS",
+      "company_name": "HDFC Bank Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE040A01034",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "yahoo_ticker": "HDFCLIFE.NS",
+      "company_name": "HDFC Life Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE795G01014",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HAVELLS",
+      "yahoo_ticker": "HAVELLS.NS",
+      "company_name": "Havells India Ltd.",
+      "industry": "Consumer Durables",
+      "isin": "INE176B01034",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "yahoo_ticker": "HEROMOTOCO.NS",
+      "company_name": "Hero MotoCorp Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE158A01026",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HINDALCO",
+      "yahoo_ticker": "HINDALCO.NS",
+      "company_name": "Hindalco Industries Ltd.",
+      "industry": "Metals & Mining",
+      "isin": "INE038A01020",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HAL",
+      "yahoo_ticker": "HAL.NS",
+      "company_name": "Hindustan Aeronautics Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE066F01020",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HINDPETRO",
+      "yahoo_ticker": "HINDPETRO.NS",
+      "company_name": "Hindustan Petroleum Corporation Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "INE094A01015",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "yahoo_ticker": "HINDUNILVR.NS",
+      "company_name": "Hindustan Unilever Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE030A01027",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HINDZINC",
+      "yahoo_ticker": "HINDZINC.NS",
+      "company_name": "Hindustan Zinc Ltd.",
+      "industry": "Metals & Mining",
+      "isin": "INE267A01025",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "POWERINDIA",
+      "yahoo_ticker": "POWERINDIA.NS",
+      "company_name": "Hitachi Energy India Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE07Y701011",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HUDCO",
+      "yahoo_ticker": "HUDCO.NS",
+      "company_name": "Housing & Urban Development Corporation Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE031A01017",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "HYUNDAI",
+      "yahoo_ticker": "HYUNDAI.NS",
+      "company_name": "Hyundai Motor India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE0V6F01027",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "yahoo_ticker": "ICICIBANK.NS",
+      "company_name": "ICICI Bank Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE090A01021",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ICICIGI",
+      "yahoo_ticker": "ICICIGI.NS",
+      "company_name": "ICICI Lombard General Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE765G01017",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ICICIAMC",
+      "yahoo_ticker": "ICICIAMC.NS",
+      "company_name": "ICICI Prudential Asset Management Company Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE346A01027",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "yahoo_ticker": "IDFCFIRSTB.NS",
+      "company_name": "IDFC First Bank Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE092T01019",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "yahoo_ticker": "ITC.NS",
+      "company_name": "ITC Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE154A01025",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "INDIANB",
+      "yahoo_ticker": "INDIANB.NS",
+      "company_name": "Indian Bank",
+      "industry": "Financial Services",
+      "isin": "INE562A01011",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "INDHOTEL",
+      "yahoo_ticker": "INDHOTEL.NS",
+      "company_name": "Indian Hotels Co. Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE053A01029",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "IOC",
+      "yahoo_ticker": "IOC.NS",
+      "company_name": "Indian Oil Corporation Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "INE242A01010",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "IRCTC",
+      "yahoo_ticker": "IRCTC.NS",
+      "company_name": "Indian Railway Catering And Tourism Corporation Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE335Y01020",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "IRFC",
+      "yahoo_ticker": "IRFC.NS",
+      "company_name": "Indian Railway Finance Corporation Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE053F01010",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "IREDA",
+      "yahoo_ticker": "IREDA.NS",
+      "company_name": "Indian Renewable Energy Development Agency Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE202E01016",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "yahoo_ticker": "INDUSTOWER.NS",
+      "company_name": "Indus Towers Ltd.",
+      "industry": "Telecommunication",
+      "isin": "INE121J01017",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "yahoo_ticker": "INDUSINDBK.NS",
+      "company_name": "IndusInd Bank Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE095A01012",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "NAUKRI",
+      "yahoo_ticker": "NAUKRI.NS",
+      "company_name": "Info Edge (India) Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE663F01032",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "INFY",
+      "yahoo_ticker": "INFY.NS",
+      "company_name": "Infosys Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE009A01021",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "INDIGO",
+      "yahoo_ticker": "INDIGO.NS",
+      "company_name": "InterGlobe Aviation Ltd.",
+      "industry": "Services",
+      "isin": "INE646L01027",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "JSWENERGY",
+      "yahoo_ticker": "JSWENERGY.NS",
+      "company_name": "JSW Energy Ltd.",
+      "industry": "Power",
+      "isin": "INE121E01018",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "yahoo_ticker": "JSWSTEEL.NS",
+      "company_name": "JSW Steel Ltd.",
+      "industry": "Metals & Mining",
+      "isin": "INE019A01038",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "yahoo_ticker": "JINDALSTEL.NS",
+      "company_name": "Jindal Steel Ltd.",
+      "industry": "Metals & Mining",
+      "isin": "INE749A01030",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "JIOFIN",
+      "yahoo_ticker": "JIOFIN.NS",
+      "company_name": "Jio Financial Services Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE758E01017",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "yahoo_ticker": "JUBLFOOD.NS",
+      "company_name": "Jubilant Foodworks Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE797F01020",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "KEI",
+      "yahoo_ticker": "KEI.NS",
+      "company_name": "KEI Industries Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE878B01027",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "KPITTECH",
+      "yahoo_ticker": "KPITTECH.NS",
+      "company_name": "KPIT Technologies Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE04I401011",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "yahoo_ticker": "KALYANKJIL.NS",
+      "company_name": "Kalyan Jewellers India Ltd.",
+      "industry": "Consumer Durables",
+      "isin": "INE303R01014",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "yahoo_ticker": "KOTAKBANK.NS",
+      "company_name": "Kotak Mahindra Bank Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE237A01036",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "LTF",
+      "yahoo_ticker": "LTF.NS",
+      "company_name": "L&T Finance Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE498L01015",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "LGEINDIA",
+      "yahoo_ticker": "LGEINDIA.NS",
+      "company_name": "LG Electronics India Ltd.",
+      "industry": "Consumer Durables",
+      "isin": "INE324D01010",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "yahoo_ticker": "LICHSGFIN.NS",
+      "company_name": "LIC Housing Finance Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE115A01026",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "LTM",
+      "yahoo_ticker": "LTM.NS",
+      "company_name": "LTM Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE214T01019",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "LT",
+      "yahoo_ticker": "LT.NS",
+      "company_name": "Larsen & Toubro Ltd.",
+      "industry": "Construction",
+      "isin": "INE018A01030",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "yahoo_ticker": "LAURUSLABS.NS",
+      "company_name": "Laurus Labs Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE947Q01028",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "LENSKART",
+      "yahoo_ticker": "LENSKART.NS",
+      "company_name": "Lenskart Solutions Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE956O01016",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "LODHA",
+      "yahoo_ticker": "LODHA.NS",
+      "company_name": "Lodha Developers Ltd.",
+      "industry": "Realty",
+      "isin": "INE670K01029",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "LUPIN",
+      "yahoo_ticker": "LUPIN.NS",
+      "company_name": "Lupin Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE326A01037",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MRF",
+      "yahoo_ticker": "MRF.NS",
+      "company_name": "MRF Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE883A01011",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "M&MFIN",
+      "yahoo_ticker": "M&MFIN.NS",
+      "company_name": "Mahindra & Mahindra Financial Services Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE774D01024",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "M&M",
+      "yahoo_ticker": "M&M.NS",
+      "company_name": "Mahindra & Mahindra Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE101A01026",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MANKIND",
+      "yahoo_ticker": "MANKIND.NS",
+      "company_name": "Mankind Pharma Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE634S01028",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MARICO",
+      "yahoo_ticker": "MARICO.NS",
+      "company_name": "Marico Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE196A01026",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MARUTI",
+      "yahoo_ticker": "MARUTI.NS",
+      "company_name": "Maruti Suzuki India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE585B01010",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MFSL",
+      "yahoo_ticker": "MFSL.NS",
+      "company_name": "Max Financial Services Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE180A01020",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "yahoo_ticker": "MAXHEALTH.NS",
+      "company_name": "Max Healthcare Institute Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE027H01010",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MAZDOCK",
+      "yahoo_ticker": "MAZDOCK.NS",
+      "company_name": "Mazagoan Dock Shipbuilders Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE249Z01020",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "yahoo_ticker": "MOTILALOFS.NS",
+      "company_name": "Motilal Oswal Financial Services Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE338I01027",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MPHASIS",
+      "yahoo_ticker": "MPHASIS.NS",
+      "company_name": "MphasiS Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE356A01018",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MCX",
+      "yahoo_ticker": "MCX.NS",
+      "company_name": "Multi Commodity Exchange of India Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE745G01043",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "yahoo_ticker": "MUTHOOTFIN.NS",
+      "company_name": "Muthoot Finance Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE414G01012",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "NHPC",
+      "yahoo_ticker": "NHPC.NS",
+      "company_name": "NHPC Ltd.",
+      "industry": "Power",
+      "isin": "INE848E01016",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "NMDC",
+      "yahoo_ticker": "NMDC.NS",
+      "company_name": "NMDC Ltd.",
+      "industry": "Metals & Mining",
+      "isin": "INE584A01023",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "NTPC",
+      "yahoo_ticker": "NTPC.NS",
+      "company_name": "NTPC Ltd.",
+      "industry": "Power",
+      "isin": "INE733E01010",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "NATIONALUM",
+      "yahoo_ticker": "NATIONALUM.NS",
+      "company_name": "National Aluminium Co. Ltd.",
+      "industry": "Metals & Mining",
+      "isin": "INE139A01034",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "NESTLEIND",
+      "yahoo_ticker": "NESTLEIND.NS",
+      "company_name": "Nestle India Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE239A01024",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "yahoo_ticker": "OBEROIRLTY.NS",
+      "company_name": "Oberoi Realty Ltd.",
+      "industry": "Realty",
+      "isin": "INE093I01010",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ONGC",
+      "yahoo_ticker": "ONGC.NS",
+      "company_name": "Oil & Natural Gas Corporation Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "INE213A01029",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "OIL",
+      "yahoo_ticker": "OIL.NS",
+      "company_name": "Oil India Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "INE274J01014",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PAYTM",
+      "yahoo_ticker": "PAYTM.NS",
+      "company_name": "One 97 Communications Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE982J01020",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "OFSS",
+      "yahoo_ticker": "OFSS.NS",
+      "company_name": "Oracle Financial Services Software Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE881D01027",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "POLICYBZR",
+      "yahoo_ticker": "POLICYBZR.NS",
+      "company_name": "PB Fintech Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE417T01026",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PIIND",
+      "yahoo_ticker": "PIIND.NS",
+      "company_name": "PI Industries Ltd.",
+      "industry": "Chemicals",
+      "isin": "INE603J01030",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PAGEIND",
+      "yahoo_ticker": "PAGEIND.NS",
+      "company_name": "Page Industries Ltd.",
+      "industry": "Textiles",
+      "isin": "INE761H01022",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PATANJALI",
+      "yahoo_ticker": "PATANJALI.NS",
+      "company_name": "Patanjali Foods Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE619A01035",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PERSISTENT",
+      "yahoo_ticker": "PERSISTENT.NS",
+      "company_name": "Persistent Systems Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE262H01021",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PHOENIXLTD",
+      "yahoo_ticker": "PHOENIXLTD.NS",
+      "company_name": "Phoenix Mills Ltd.",
+      "industry": "Realty",
+      "isin": "INE211B01039",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PIDILITIND",
+      "yahoo_ticker": "PIDILITIND.NS",
+      "company_name": "Pidilite Industries Ltd.",
+      "industry": "Chemicals",
+      "isin": "INE318A01026",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "POLYCAB",
+      "yahoo_ticker": "POLYCAB.NS",
+      "company_name": "Polycab India Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE455K01017",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PFC",
+      "yahoo_ticker": "PFC.NS",
+      "company_name": "Power Finance Corporation Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE134E01011",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "yahoo_ticker": "POWERGRID.NS",
+      "company_name": "Power Grid Corporation of India Ltd.",
+      "industry": "Power",
+      "isin": "INE752E01010",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PREMIERENE",
+      "yahoo_ticker": "PREMIERENE.NS",
+      "company_name": "Premier Energies Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE0BS701011",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PRESTIGE",
+      "yahoo_ticker": "PRESTIGE.NS",
+      "company_name": "Prestige Estates Projects Ltd.",
+      "industry": "Realty",
+      "isin": "INE811K01011",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "PNB",
+      "yahoo_ticker": "PNB.NS",
+      "company_name": "Punjab National Bank",
+      "industry": "Financial Services",
+      "isin": "INE160A01022",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "RECLTD",
+      "yahoo_ticker": "RECLTD.NS",
+      "company_name": "REC Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE020B01018",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "RADICO",
+      "yahoo_ticker": "RADICO.NS",
+      "company_name": "Radico Khaitan Ltd",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE944F01028",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "RVNL",
+      "yahoo_ticker": "RVNL.NS",
+      "company_name": "Rail Vikas Nigam Ltd.",
+      "industry": "Construction",
+      "isin": "INE415G01027",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "RELIANCE",
+      "yahoo_ticker": "RELIANCE.NS",
+      "company_name": "Reliance Industries Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "INE002A01018",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SBICARD",
+      "yahoo_ticker": "SBICARD.NS",
+      "company_name": "SBI Cards and Payment Services Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE018E01016",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SBILIFE",
+      "yahoo_ticker": "SBILIFE.NS",
+      "company_name": "SBI Life Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE123W01016",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SRF",
+      "yahoo_ticker": "SRF.NS",
+      "company_name": "SRF Ltd.",
+      "industry": "Chemicals",
+      "isin": "INE647A01010",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "MOTHERSON",
+      "yahoo_ticker": "MOTHERSON.NS",
+      "company_name": "Samvardhana Motherson International Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE775A01035",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SHREECEM",
+      "yahoo_ticker": "SHREECEM.NS",
+      "company_name": "Shree Cement Ltd.",
+      "industry": "Construction Materials",
+      "isin": "INE070A01015",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "yahoo_ticker": "SHRIRAMFIN.NS",
+      "company_name": "Shriram Finance Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE721A01047",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ENRIN",
+      "yahoo_ticker": "ENRIN.NS",
+      "company_name": "Siemens Energy India Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE1NPP01017",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SIEMENS",
+      "yahoo_ticker": "SIEMENS.NS",
+      "company_name": "Siemens Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE003A01024",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SOLARINDS",
+      "yahoo_ticker": "SOLARINDS.NS",
+      "company_name": "Solar Industries India Ltd.",
+      "industry": "Chemicals",
+      "isin": "INE343H01029",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "yahoo_ticker": "SBIN.NS",
+      "company_name": "State Bank of India",
+      "industry": "Financial Services",
+      "isin": "INE062A01020",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SAIL",
+      "yahoo_ticker": "SAIL.NS",
+      "company_name": "Steel Authority of India Ltd.",
+      "industry": "Metals & Mining",
+      "isin": "INE114A01011",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "yahoo_ticker": "SUNPHARMA.NS",
+      "company_name": "Sun Pharmaceutical Industries Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE044A01036",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SUPREMEIND",
+      "yahoo_ticker": "SUPREMEIND.NS",
+      "company_name": "Supreme Industries Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE195A01028",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SUZLON",
+      "yahoo_ticker": "SUZLON.NS",
+      "company_name": "Suzlon Energy Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE040H01021",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "SWIGGY",
+      "yahoo_ticker": "SWIGGY.NS",
+      "company_name": "Swiggy Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE00H001014",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "yahoo_ticker": "TVSMOTOR.NS",
+      "company_name": "TVS Motor Company Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE494B01023",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TATACAP",
+      "yahoo_ticker": "TATACAP.NS",
+      "company_name": "Tata Capital Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE976I01016",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TATACOMM",
+      "yahoo_ticker": "TATACOMM.NS",
+      "company_name": "Tata Communications Ltd.",
+      "industry": "Telecommunication",
+      "isin": "INE151A01013",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "yahoo_ticker": "TCS.NS",
+      "company_name": "Tata Consultancy Services Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE467B01029",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TATACONSUM",
+      "yahoo_ticker": "TATACONSUM.NS",
+      "company_name": "Tata Consumer Products Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE192A01025",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TATAELXSI",
+      "yahoo_ticker": "TATAELXSI.NS",
+      "company_name": "Tata Elxsi Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE670A01012",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TATAINVEST",
+      "yahoo_ticker": "TATAINVEST.NS",
+      "company_name": "Tata Investment Corporation Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE672A01026",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TMCV",
+      "yahoo_ticker": "TMCV.NS",
+      "company_name": "Tata Motors Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE1TAE01010",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TMPV",
+      "yahoo_ticker": "TMPV.NS",
+      "company_name": "Tata Motors Passenger Vehicles Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE155A01022",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TATAPOWER",
+      "yahoo_ticker": "TATAPOWER.NS",
+      "company_name": "Tata Power Co. Ltd.",
+      "industry": "Power",
+      "isin": "INE245A01021",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TATASTEEL",
+      "yahoo_ticker": "TATASTEEL.NS",
+      "company_name": "Tata Steel Ltd.",
+      "industry": "Metals & Mining",
+      "isin": "INE081A01020",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TECHM",
+      "yahoo_ticker": "TECHM.NS",
+      "company_name": "Tech Mahindra Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE669C01036",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TITAN",
+      "yahoo_ticker": "TITAN.NS",
+      "company_name": "Titan Company Ltd.",
+      "industry": "Consumer Durables",
+      "isin": "INE280A01028",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "yahoo_ticker": "TORNTPHARM.NS",
+      "company_name": "Torrent Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE685A01028",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TRENT",
+      "yahoo_ticker": "TRENT.NS",
+      "company_name": "Trent Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE849A01020",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "TIINDIA",
+      "yahoo_ticker": "TIINDIA.NS",
+      "company_name": "Tube Investments of India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "isin": "INE974X01010",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "UPL",
+      "yahoo_ticker": "UPL.NS",
+      "company_name": "UPL Ltd.",
+      "industry": "Chemicals",
+      "isin": "INE628A01036",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "yahoo_ticker": "ULTRACEMCO.NS",
+      "company_name": "UltraTech Cement Ltd.",
+      "industry": "Construction Materials",
+      "isin": "INE481G01011",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "UNIONBANK",
+      "yahoo_ticker": "UNIONBANK.NS",
+      "company_name": "Union Bank of India",
+      "industry": "Financial Services",
+      "isin": "INE692A01016",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "UNITDSPR",
+      "yahoo_ticker": "UNITDSPR.NS",
+      "company_name": "United Spirits Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE854D01024",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "VBL",
+      "yahoo_ticker": "VBL.NS",
+      "company_name": "Varun Beverages Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "isin": "INE200M01039",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "VEDL",
+      "yahoo_ticker": "VEDL.NS",
+      "company_name": "Vedanta Ltd.",
+      "industry": "Metals & Mining",
+      "isin": "INE205A01025",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "VMM",
+      "yahoo_ticker": "VMM.NS",
+      "company_name": "Vishal Mega Mart Ltd.",
+      "industry": "Consumer Services",
+      "isin": "INE01EA01019",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "IDEA",
+      "yahoo_ticker": "IDEA.NS",
+      "company_name": "Vodafone Idea Ltd.",
+      "industry": "Telecommunication",
+      "isin": "INE669E01016",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "VOLTAS",
+      "yahoo_ticker": "VOLTAS.NS",
+      "company_name": "Voltas Ltd.",
+      "industry": "Consumer Durables",
+      "isin": "INE226A01021",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "WAAREEENER",
+      "yahoo_ticker": "WAAREEENER.NS",
+      "company_name": "Waaree Energies Ltd.",
+      "industry": "Capital Goods",
+      "isin": "INE377N01017",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "WIPRO",
+      "yahoo_ticker": "WIPRO.NS",
+      "company_name": "Wipro Ltd.",
+      "industry": "Information Technology",
+      "isin": "INE075A01022",
+      "indices": [
+        "NIFTY_50",
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "YESBANK",
+      "yahoo_ticker": "YESBANK.NS",
+      "company_name": "Yes Bank Ltd.",
+      "industry": "Financial Services",
+      "isin": "INE528G01035",
+      "indices": [
+        "NIFTY_200"
+      ]
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "yahoo_ticker": "ZYDUSLIFE.NS",
+      "company_name": "Zydus Lifesciences Ltd.",
+      "industry": "Healthcare",
+      "isin": "INE010B01027",
+      "indices": [
+        "NIFTY_NEXT_50",
+        "NIFTY_200"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "stc_turn_alma_long",
+  "name": "STC Turn + ALMA Long",
+  "category": "Composite",
+  "weight": 1.0,
+  "demo": false,
+  "documentation": "## STC Turn + ALMA Long\n\nA three-state composite of momentum (Schaff Trend Cycle) and trend (ALMA SD SuperTrend), evaluated on the daily timeframe.\n\n**Displayed value:** the **stock price at the moment STC last turned green** (most recent flip from falling to rising), held forward.\n\n**States**\n- 🟢 **Green** — STC **crossed up through 25** within the **last 3 trading days** (a fresh cross, i.e. STC was ≤ 25 and is now > 25), **and** the ALMA SD SuperTrend line is **rising** (latest > previous).\n- 🔴 **Red** — STC **crossed down through 75** within the **last 3 trading days** (STC was ≥ 75 and is now < 75), **and** the ALMA SD SuperTrend line is **falling**.\n- 🔵 **Blue** — every other case, including stocks that crossed these levels longer than 3 days ago. The value is still shown; the box is neutral.\n\nGreen is checked first, so if both crosses occur within the window, the cell shows green.\n\n**Scoring:** green counts as a met criterion, red as a fail, and blue is excluded from the score (neutral).",
+  "display": { "indicator": "stc_turn_price" },
+  "signal": {
+    "green": {
+      "all": [
+        {
+          "any": [
+            { "all": [
+              { "left": { "indicator": "stc" }, "op": ">", "right": { "value": 25 } },
+              { "left": { "indicator": "stc", "offset": 1 }, "op": "<=", "right": { "value": 25 } }
+            ]},
+            { "all": [
+              { "left": { "indicator": "stc", "offset": 1 }, "op": ">", "right": { "value": 25 } },
+              { "left": { "indicator": "stc", "offset": 2 }, "op": "<=", "right": { "value": 25 } }
+            ]},
+            { "all": [
+              { "left": { "indicator": "stc", "offset": 2 }, "op": ">", "right": { "value": 25 } },
+              { "left": { "indicator": "stc", "offset": 3 }, "op": "<=", "right": { "value": 25 } }
+            ]}
+          ]
+        },
+        {
+          "left": { "indicator": "alma_sd_supertrend", "line": "supertrend" },
+          "op": ">",
+          "right": { "indicator": "alma_sd_supertrend", "line": "supertrend", "offset": 1 }
+        }
+      ]
+    },
+    "red": {
+      "all": [
+        {
+          "any": [
+            { "all": [
+              { "left": { "indicator": "stc" }, "op": "<", "right": { "value": 75 } },
+              { "left": { "indicator": "stc", "offset": 1 }, "op": ">=", "right": { "value": 75 } }
+            ]},
+            { "all": [
+              { "left": { "indicator": "stc", "offset": 1 }, "op": "<", "right": { "value": 75 } },
+              { "left": { "indicator": "stc", "offset": 2 }, "op": ">=", "right": { "value": 75 } }
+            ]},
+            { "all": [
+              { "left": { "indicator": "stc", "offset": 2 }, "op": "<", "right": { "value": 75 } },
+              { "left": { "indicator": "stc", "offset": 3 }, "op": ">=", "right": { "value": 75 } }
+            ]}
+          ]
+        },
+        {
+          "left": { "indicator": "alma_sd_supertrend", "line": "supertrend" },
+          "op": "<",
+          "right": { "indicator": "alma_sd_supertrend", "line": "supertrend", "offset": 1 }
+        }
+      ]
+    }
+  }
+}

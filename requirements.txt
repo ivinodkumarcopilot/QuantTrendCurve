@@ -1,0 +1,5 @@
+fastapi>=0.115
+requests>=2.32
+curl_cffi>=0.7
+libsql-experimental>=0.0.40
+mangum>=0.17

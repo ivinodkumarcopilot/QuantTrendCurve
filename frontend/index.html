@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuantTrendCurve</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+  <div id="app">
+    <!-- TOP NAV -->
+    <nav id="topnav">
+      <div class="brand">
+        <span class="brand-mark">QTC</span>
+        <span class="brand-name">QuantTrendCurve</span>
+      </div>
+      <div class="nav-links">
+        <button class="nav-link active" data-view="charts">Charts</button>
+        <button class="nav-link" data-view="strategies">Strategies</button>
+        <button class="nav-link" data-view="scanner">Scanner</button>
+        <button class="nav-link" data-view="market">Market Activity</button>
+      </div>
+      <div class="nav-right">
+        <button id="demo-toggle" class="demo-toggle" title="Show built-in sample strategies">
+          <span class="dot"></span><span class="demo-label">Demo mode</span>
+        </button>
+        <span id="nav-status"></span>
+      </div>
+    </nav>
+
+    <div id="view-container">
+      <!-- ============ CHARTS ============ -->
+      <section id="view-charts" class="view active">
+        <aside class="side">
+          <div class="search-wrap">
+            <input id="search" type="text" placeholder="Search company or symbol…" autocomplete="off" />
+          </div>
+          <div id="index-tabs" class="index-tabs">
+            <button class="tab active" data-index="">All</button>
+            <button class="tab" data-index="NIFTY_50">Nifty 50</button>
+            <button class="tab" data-index="NIFTY_NEXT_50">Next 50</button>
+            <button class="tab" data-index="NIFTY_200">Nifty 200</button>
+          </div>
+          <div id="stock-count" class="side-count"></div>
+          <ul id="stock-list" class="list"></ul>
+        </aside>
+
+        <main class="detail">
+          <header id="chart-header">
+            <div class="title-block">
+              <h1 id="stock-name">Select a stock</h1>
+              <div id="stock-meta" class="muted-meta"></div>
+            </div>
+            <div id="quote-block" class="quote-block"></div>
+          </header>
+          <div id="controls" class="controls">
+            <div class="ctrl-group" id="range-group">
+              <button data-range="1M">1M</button>
+              <button data-range="6M">6M</button>
+              <button data-range="1Y" class="active">1Y</button>
+              <button data-range="5Y">5Y</button>
+              <button data-range="MAX">Max</button>
+            </div>
+            <div class="ctrl-group" id="type-group">
+              <button data-type="candlestick" class="active">Candles</button>
+              <button data-type="line">Line</button>
+            </div>
+            <div class="ctrl-group" id="ma-group">
+              <button data-ma="50" class="active">SMA 50</button>
+              <button data-ma="200" class="active">SMA 200</button>
+              <button data-ma="volume" class="active">Volume</button>
+            </div>
+          </div>
+          <div id="chart-container">
+            <div id="chart"></div>
+            <div id="chart-empty" class="overlay">Pick a stock from the list to see its chart.</div>
+            <div id="chart-loading" class="overlay loading" hidden>Loading…</div>
+          </div>
+          <footer class="status-bar">
+            <span id="status-msg"></span>
+            <span class="status-right">
+              <a href="https://www.tradingview.com" target="_blank" rel="noopener noreferrer" class="attribution">Charts by TradingView</a>
+              <span id="api-label"></span>
+            </span>
+          </footer>
+        </main>
+      </section>
+
+      <!-- ============ STRATEGIES ============ -->
+      <section id="view-strategies" class="view">
+        <aside class="side">
+          <div class="search-wrap">
+            <input id="strat-search" type="text" placeholder="Search strategies…" autocomplete="off" />
+          </div>
+          <div id="strat-count" class="side-count"></div>
+          <ul id="strat-list" class="list"></ul>
+        </aside>
+        <main class="detail">
+          <article id="strat-doc" class="doc">
+            <div class="overlay">Select a strategy to read its documentation.</div>
+          </article>
+        </main>
+      </section>
+
+      <!-- ============ SCANNER ============ -->
+      <section id="view-scanner" class="view">
+        <div class="scanner-wrap">
+          <div class="scanner-toolbar">
+            <label>Universe
+              <select id="scan-index">
+                <option value="">All (Nifty 200)</option>
+                <option value="NIFTY_50">Nifty 50</option>
+                <option value="NIFTY_NEXT_50">Nifty Next 50</option>
+                <option value="NIFTY_200">Nifty 200</option>
+              </select>
+            </label>
+            <button id="scan-run" class="primary">Run Scan</button>
+            <button id="weights-toggle">Adjust weights</button>
+            <input id="scan-search" class="scan-search" type="text" placeholder="Filter stocks…" autocomplete="off" />
+            <span id="scan-status" class="muted-meta"></span>
+          </div>
+          <div id="weights-panel" class="weights-panel" hidden></div>
+          <div id="scan-table-wrap" class="scan-table-wrap">
+            <div class="overlay">Click <b>Run Scan</b> to evaluate every strategy across the universe.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MARKET ACTIVITY ============ -->
+      <section id="view-market" class="view">
+        <div class="market-wrap">
+          <div class="market-head">
+            <h1>Market Activity</h1>
+            <button id="market-refresh" class="ghost">Refresh</button>
+          </div>
+          <div class="market-grid">
+            <div class="widget">
+              <div class="widget-title">FII / DII Activity <span id="fiidii-date" class="muted-meta"></span></div>
+              <div class="widget-body" id="fiidii-body"><div class="overlay">Loading…</div></div>
+              <div class="widget-note">Market-wide provisional cash-market figures (₹ crore). Source: NSE.</div>
+            </div>
+            <div class="widget">
+              <div class="widget-title">F&amp;O Ban List <span id="ban-date" class="muted-meta"></span></div>
+              <div class="widget-body" id="ban-body"><div class="overlay">Loading…</div></div>
+              <div class="widget-note">Stocks where F&amp;O open interest &gt; 95% of MWPL — new positions barred until OI &lt; 80%.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="charts.js"></script>
+  <script src="strategies.js"></script>
+  <script src="scanner.js"></script>
+  <script src="market.js"></script>
+  <script>QTC.boot();</script>
+</body>
+</html>

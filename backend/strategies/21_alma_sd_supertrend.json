@@ -1,0 +1,18 @@
+{
+  "id": "alma_sd_supertrend",
+  "name": "ALMA SD SuperTrend",
+  "category": "Trend",
+  "weight": 1.0,
+  "demo": false,
+  "documentation": "## ALMA SD SuperTrend\n\nA SuperTrend-style trend filter built on an ALMA (Arnaud Legoux Moving Average) instead of price, with bands set by standard deviation rather than ATR.\n\n**Calculation**\n- `ALMA = ALMA(close, length 35, offset 0.85, sigma 4)`\n- `SD = stdev(close, 33)`\n- Upper band = `ALMA + 1.8 × SD`, Lower band = `ALMA − 1.8 × SD`\n- The bands ratchet SuperTrend-style (each only loosens in the trend's direction), and the trend flips when price closes through the active band.\n\n**Passes when:** the SuperTrend direction is **long** (`direction < 0`) — i.e. price is riding the lower band in an uptrend.\n\n**Displayed value:** the active SuperTrend line (the trailing stop level). In an uptrend this sits below price as support; on a flip it jumps above.\n\n_Based on “Alma SD SuperTrend” by oquant (MPL-2.0)._",
+  "display": { "indicator": "alma_sd_supertrend", "line": "supertrend" },
+  "rules": {
+    "all": [
+      {
+        "left": { "indicator": "alma_sd_supertrend", "line": "direction" },
+        "op": "<",
+        "right": { "value": 0 }
+      }
+    ]
+  }
+}

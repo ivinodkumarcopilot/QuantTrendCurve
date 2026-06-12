@@ -1,0 +1,24 @@
+{
+  "id": "volume_surge",
+  "name": "Volume Surge",
+  "category": "Volume",
+  "weight": 0.5,
+  "demo": true,
+  "documentation": "## Volume Surge\n\n**Criteria:** Latest volume is at least 1.5× the 20-day average volume.\n\nA surge in volume signals heightened participation and conviction behind the current move. Used as a confirmation filter alongside trend/momentum signals rather than on its own.\n\n**Passes when:** `Volume >= 1.5 × SMA(Volume, 20)`",
+  "rules": {
+    "all": [
+      {
+        "left": {
+          "indicator": "volume"
+        },
+        "op": ">=",
+        "right": {
+          "indicator": "sma",
+          "period": 20,
+          "source": "volume",
+          "mult": 1.5
+        }
+      }
+    ]
+  }
+}

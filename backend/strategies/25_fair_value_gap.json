@@ -1,0 +1,23 @@
+{
+  "id": "fair_value_gap",
+  "name": "Fair Value Gap Mitigation",
+  "category": "Smart Money",
+  "weight": 1.0,
+  "demo": false,
+  "documentation": "## Fair Value Gap (FVG) Mitigation\n\nA Fair Value Gap is a 3-candle **imbalance**: a bullish FVG exists when candle 1's high is below candle 3's low, leaving a price zone that didn't trade. Price often returns to 'fill' that gap, so a bullish FVG acts as **support** and a bearish FVG as **resistance**.\n\n- 🟢 **Green** — a recent **bullish FVG** (within ~20 bars) is still unfilled, price has **tapped back into the gap** in the last few days and **closes above the gap bottom** (holding it as support), **and** the stock is in an uptrend (close > 50-day SMA). A buy-the-retrace-into-imbalance setup.\n- 🔴 **Red** — the mirror: a recent **bearish FVG** acting as resistance, price tapping it from below and closing under it, in a downtrend (close < 50-day SMA).\n- 🔵 **Blue** — no active FVG mitigation. \n\n**Displayed value:** the mid-price of the active FVG zone — the support (green) or resistance (red) level price is reacting to.\n\nDaily timeframe. A gap is considered *invalidated* once price closes beyond it. Tunable: `lookback` (how far back a gap can be), `recent_tap` (how recently price must have entered the zone), and the trend SMA.",
+  "display": { "indicator": "fvg", "line": "level", "min_gap_pct": 1.0 },
+  "signal": {
+    "green": {
+      "all": [
+        { "left": { "indicator": "fvg", "line": "signal", "min_gap_pct": 1.0 }, "op": "==", "right": { "value": 1 } },
+        { "left": { "indicator": "close" }, "op": ">", "right": { "indicator": "sma", "period": 50 } }
+      ]
+    },
+    "red": {
+      "all": [
+        { "left": { "indicator": "fvg", "line": "signal", "min_gap_pct": 1.0 }, "op": "==", "right": { "value": -1 } },
+        { "left": { "indicator": "close" }, "op": "<", "right": { "indicator": "sma", "period": 50 } }
+      ]
+    }
+  }
+}

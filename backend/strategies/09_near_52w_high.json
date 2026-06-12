@@ -1,0 +1,24 @@
+{
+  "id": "near_52w_high",
+  "name": "Near 52-Week High",
+  "category": "Breakout",
+  "weight": 1.5,
+  "demo": true,
+  "documentation": "## Near 52-Week High\n\n**Criteria:** Latest close is within 10% of its highest close over the last 252 trading days (~52 weeks).\n\nStocks trading near their 52-week high face little overhead supply and tend to keep making new highs — the basis of breakout and \"new-high\" momentum strategies.\n\n**Passes when:** `Close >= 0.90 × Highest Close(252)`",
+  "rules": {
+    "all": [
+      {
+        "left": {
+          "indicator": "close"
+        },
+        "op": ">=",
+        "right": {
+          "indicator": "highest",
+          "period": 252,
+          "source": "close",
+          "mult": 0.9
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+name: Refresh Market Data
+
+on:
+  schedule:
+    # Every hour during NSE market hours (9:15 AM - 3:30 PM IST = 3:45 - 10:00 UTC)
+    # Runs at minute 30 past hours 3-9 UTC (9:30 AM - 3:30 PM IST), Mon-Fri
+    - cron: '30 3-9 * * 1-5'
+    # End-of-day final refresh at 6:00 PM IST = 12:30 UTC
+    - cron: '30 12 * * 1-5'
+  workflow_dispatch:  # Manual trigger from GitHub UI
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          cd backend
+          pip install -r requirements.txt
+
+      - name: Run realtime refresh
+        working-directory: backend
+        env:
+          TURSO_DATABASE_URL: ${{ secrets.TURSO_DATABASE_URL }}
+          TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
+        run: python fetch_realtime.py
+
+      - name: Run fundamentals refresh (weekly only)
+        if: github.event.schedule == '30 12 * * 1-5' && github.event_name == 'schedule'
+        working-directory: backend
+        env:
+          TURSO_DATABASE_URL: ${{ secrets.TURSO_DATABASE_URL }}
+          TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
+        run: python fetch_fundamentals.py

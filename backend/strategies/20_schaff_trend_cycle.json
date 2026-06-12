@@ -1,0 +1,22 @@
+{
+  "id": "schaff_trend_cycle",
+  "name": "Schaff Trend Cycle",
+  "category": "Momentum",
+  "weight": 1.0,
+  "demo": false,
+  "documentation": "## Schaff Trend Cycle (STC)\n\nThe Schaff Trend Cycle is a momentum oscillator (0–100) that runs a MACD through a double stochastic smoothing, making it faster and less laggy than MACD alone. Bands sit at **25 (lower)** and **75 (upper)**.\n\n**Calculation**\n- `MACD = EMA(close, 23) − EMA(close, 50)`\n- `K = Stochastic(MACD, 10)`, then `D = EMA(K, 3)`\n- `KD = Stochastic(D, 10)`, then `STC = EMA(KD, 3)`, clamped to 0–100\n\n**Passes when:** STC is above the lower band **and** rising — i.e. `STC > 25` **and** `STC > STC[previous bar]`. This flags stocks currently in a bullish STC up-leg, rather than only the single crossover bar.\n\n**Why it matters:** STC turning up out of the lower zone is an early momentum signal; requiring it to also be rising filters out stocks that have already rolled over.\n\n_Based on the Schaff Trend Cycle indicator by Alex Orekhov (everget), MIT-licensed._",
+  "rules": {
+    "all": [
+      {
+        "left": { "indicator": "stc" },
+        "op": ">",
+        "right": { "value": 25 }
+      },
+      {
+        "left": { "indicator": "stc" },
+        "op": ">",
+        "right": { "indicator": "stc", "offset": 1 }
+      }
+    ]
+  }
+}

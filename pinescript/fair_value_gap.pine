@@ -1,0 +1,76 @@
+//@version=6
+// QuantTrendCurve - Strategy 6: Fair Value Gap (FVG) Mitigation
+// Mirrors the scanner's "Fair Value Gap Mitigation" column.
+//   GREEN : unfilled bullish FVG (within `lookback`) tapped in last `recentTap` bars,
+//           close holds above the gap bottom, and close > 50-SMA (uptrend).
+//   RED   : mirror with a bearish FVG as resistance in a downtrend.
+// Run on the DAILY timeframe.
+indicator("QTC Fair Value Gap Mitigation", shorttitle="QTC FVG", overlay=true)
+
+lookback  = input.int(20, "Lookback for gap (bars)")
+recentTap = input.int(3,  "Tap must be within last N bars")
+minGapPct = input.float(1.0, "Minimum gap size (% of price)", step=0.25)
+trendLen  = input.int(50, "Trend SMA length")
+
+sma = ta.sma(close, trendLen)
+
+// Returns [signal, level]: +1 bullish mitigation, -1 bearish, 0 none.
+detect() =>
+    int sig = 0
+    float lvl = na
+    // ---- bullish FVG as support ----
+    for j = 1 to lookback
+        if sig == 0
+            c1h = high[j + 2]
+            c3l = low[j]
+            if c1h < c3l
+                gl = c1h
+                gh = c3l
+                gapOk = (gh - gl) / ((gh + gl) / 2.0) * 100.0 >= minGapPct
+                filled = false
+                for m = 0 to j
+                    if close[m] < gl
+                        filled := true
+                tapped = false
+                for m = 0 to math.min(recentTap - 1, j - 1)
+                    if low[m] <= gh
+                        tapped := true
+                if gapOk and not filled and tapped and close >= gl
+                    sig := 1
+                    lvl := (gl + gh) / 2.0
+    // ---- bearish FVG as resistance ----
+    if sig == 0
+        for j = 1 to lookback
+            if sig == 0
+                c1l = low[j + 2]
+                c3h = high[j]
+                if c1l > c3h
+                    glb = c3h
+                    ghb = c1l
+                    gapOk = (ghb - glb) / ((ghb + glb) / 2.0) * 100.0 >= minGapPct
+                    filled = false
+                    for m = 0 to j
+                        if close[m] > ghb
+                            filled := true
+                    tapped = false
+                    for m = 0 to math.min(recentTap - 1, j - 1)
+                        if high[m] >= glb
+                            tapped := true
+                    if gapOk and not filled and tapped and close <= ghb
+                        sig := -1
+                        lvl := (glb + ghb) / 2.0
+    [sig, lvl]
+
+[sig, lvl] = detect()
+
+isGreen = sig == 1 and close > sma
+isRed   = sig == -1 and close < sma
+
+plot(sma, "50-SMA", color=color.new(color.gray, 0))
+plot(not na(lvl) ? lvl : na, "FVG level", color=color.new(color.blue, 0), style=plot.style_circles, linewidth=2)
+bgcolor(isGreen ? color.new(color.green, 85) : isRed ? color.new(color.red, 85) : na)
+plotshape(isGreen, title="BUY (bullish FVG support)", style=shape.triangleup,   location=location.belowbar, color=color.new(color.green,0), size=size.small, text="FVG")
+plotshape(isRed,   title="SELL (bearish FVG resist)", style=shape.triangledown, location=location.abovebar, color=color.new(color.red,0),   size=size.small, text="FVG")
+
+alertcondition(isGreen, "QTC Bullish FVG mitigation", "Bullish FVG support tapped on {{ticker}}")
+alertcondition(isRed,   "QTC Bearish FVG mitigation", "Bearish FVG resistance tapped on {{ticker}}")

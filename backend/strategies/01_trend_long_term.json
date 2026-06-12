@@ -1,0 +1,22 @@
+{
+  "id": "trend_long_term",
+  "name": "Long-Term Uptrend",
+  "category": "Trend",
+  "weight": 2.0,
+  "demo": true,
+  "documentation": "## Long-Term Uptrend\n\n**Criteria:** Latest close is above the 200-day simple moving average (SMA 200).\n\nThe 200-day SMA is the most widely watched line for the primary trend. Price trading above it is the classic definition of a long-term bull regime; below it, institutions tend to treat the stock as a long-term downtrend.\n\n**Passes when:** `Close > SMA(200)`\n\n**Why it matters:** Trend-following systems concentrate exposure in names above their 200-day line because that is where the bulk of sustained advances occur.",
+  "rules": {
+    "all": [
+      {
+        "left": {
+          "indicator": "close"
+        },
+        "op": ">",
+        "right": {
+          "indicator": "sma",
+          "period": 200
+        }
+      }
+    ]
+  }
+}

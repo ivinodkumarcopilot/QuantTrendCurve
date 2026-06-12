@@ -1,0 +1,23 @@
+{
+  "id": "golden_cross",
+  "name": "Golden Cross Regime",
+  "category": "Trend",
+  "weight": 1.5,
+  "demo": true,
+  "documentation": "## Golden Cross Regime\n\n**Criteria:** The 50-day SMA is above the 200-day SMA.\n\nA *golden cross* is the moment the 50-day average crosses above the 200-day average. This strategy checks the resulting **regime** — i.e. that the stock is currently in the post-golden-cross state — which is more useful for a daily scan than the single crossover day.\n\n**Passes when:** `SMA(50) > SMA(200)`\n\n**Why it matters:** When the medium-term average leads the long-term average, momentum and trend agree, historically a favourable backdrop for continuation.",
+  "rules": {
+    "all": [
+      {
+        "left": {
+          "indicator": "sma",
+          "period": 50
+        },
+        "op": ">",
+        "right": {
+          "indicator": "sma",
+          "period": 200
+        }
+      }
+    ]
+  }
+}

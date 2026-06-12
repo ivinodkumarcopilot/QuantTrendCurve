@@ -1,0 +1,24 @@
+{
+  "id": "sma50_rising",
+  "name": "50-Day Slope Rising",
+  "category": "Trend",
+  "weight": 1.0,
+  "demo": true,
+  "documentation": "## 50-Day Slope Rising\n\n**Criteria:** The 50-day SMA today is higher than it was 10 trading days ago.\n\nA rising moving average confirms that the trend is not just *in place* but actively *strengthening*. A flat or falling average warns of stalling momentum even if price is still above it.\n\n**Passes when:** `SMA(50) now > SMA(50) 10 bars ago`",
+  "rules": {
+    "all": [
+      {
+        "left": {
+          "indicator": "sma",
+          "period": 50
+        },
+        "op": ">",
+        "right": {
+          "indicator": "sma",
+          "period": 50,
+          "offset": 10
+        }
+      }
+    ]
+  }
+}

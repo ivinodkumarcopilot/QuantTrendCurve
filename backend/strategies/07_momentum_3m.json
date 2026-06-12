@@ -1,0 +1,22 @@
+{
+  "id": "momentum_3m",
+  "name": "3-Month Momentum Positive",
+  "category": "Momentum",
+  "weight": 1.0,
+  "demo": true,
+  "documentation": "## 3-Month Momentum Positive\n\n**Criteria:** Price is higher than it was ~3 months (63 trading days) ago.\n\nClassic absolute-momentum check: a positive trailing 3-month return is one of the most robust predictors of near-term continuation in academic momentum research.\n\n**Passes when:** `ROC(63) > 0%`",
+  "rules": {
+    "all": [
+      {
+        "left": {
+          "indicator": "roc",
+          "period": 63
+        },
+        "op": ">",
+        "right": {
+          "value": 0
+        }
+      }
+    ]
+  }
+}

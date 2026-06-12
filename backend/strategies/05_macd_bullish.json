@@ -1,0 +1,23 @@
+{
+  "id": "macd_bullish",
+  "name": "MACD Bullish",
+  "category": "Momentum",
+  "weight": 1.5,
+  "demo": true,
+  "documentation": "## MACD Bullish\n\n**Criteria:** The MACD line is above its signal line.\n\nMACD (12/26/9) measures the relationship between two EMAs. When the MACD line sits above the signal line, short-term momentum is outpacing the medium term — a bullish momentum reading.\n\n**Passes when:** `MACD line > Signal line`\n\n**Note:** Uses the standard 12/26/9 parameters.",
+  "rules": {
+    "all": [
+      {
+        "left": {
+          "indicator": "macd",
+          "line": "macd"
+        },
+        "op": ">",
+        "right": {
+          "indicator": "macd",
+          "line": "signal"
+        }
+      }
+    ]
+  }
+}

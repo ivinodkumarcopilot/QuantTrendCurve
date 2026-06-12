@@ -1,0 +1,22 @@
+{
+  "id": "momentum_6m",
+  "name": "6-Month Momentum Strong",
+  "category": "Momentum",
+  "weight": 1.0,
+  "demo": true,
+  "documentation": "## 6-Month Momentum Strong\n\n**Criteria:** Trailing ~6-month (126 trading day) return exceeds 5%.\n\nA higher bar than the 3-month check, this filters for stocks with sustained medium-term outperformance rather than a brief pop.\n\n**Passes when:** `ROC(126) > 5%`",
+  "rules": {
+    "all": [
+      {
+        "left": {
+          "indicator": "roc",
+          "period": 126
+        },
+        "op": ">",
+        "right": {
+          "value": 5
+        }
+      }
+    ]
+  }
+}

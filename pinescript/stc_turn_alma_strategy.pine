@@ -1,0 +1,119 @@
+//@version=6
+// QuantTrendCurve - Strategy 3 BACKTEST: STC Turn + ALMA Long
+// GREEN = BUY: STC crossed UP through 25 within last 3 bars AND ALMA-SD SuperTrend line rising.
+// RED   = SELL: STC crossed DOWN through 75 within last 3 bars AND ALMA-SD SuperTrend line falling.
+// Mirrors the scanner's "STC Turn + ALMA Long" column. Use the DAILY timeframe.
+strategy("QTC STC Turn + ALMA Long - Backtest", shorttitle="QTC STC+ALMA Strat",
+     overlay=true, initial_capital=100000,
+     default_qty_type=strategy.percent_of_equity, default_qty_value=100,
+     commission_type=strategy.commission.percent, commission_value=0.05,
+     slippage=2, pyramiding=0)
+
+// ---------------- Inputs ----------------
+// Schaff Trend Cycle (everget defaults)
+stcFast = input.int(23, "STC MACD Fast", group="Schaff Trend Cycle")
+stcSlow = input.int(50, "STC MACD Slow", group="Schaff Trend Cycle")
+stcCyc  = input.int(10, "STC Cycle Length", group="Schaff Trend Cycle")
+stcD1   = input.int(3,  "STC %D 1", group="Schaff Trend Cycle")
+stcD2   = input.int(3,  "STC %D 2", group="Schaff Trend Cycle")
+upBand  = input.float(75, "STC upper (cross-down = red)", group="Schaff Trend Cycle")
+loBand  = input.float(25, "STC lower (cross-up = green)", group="Schaff Trend Cycle")
+crossWin = input.int(3, "Cross must be within last N bars", group="Schaff Trend Cycle")
+
+// ALMA SD SuperTrend (oquant defaults)
+almaLen = input.int(35, "ALMA Length", group="ALMA SD SuperTrend")
+almaOff = input.float(0.85, "ALMA Offset", group="ALMA SD SuperTrend")
+almaSig = input.float(4.0, "ALMA Sigma", group="ALMA SD SuperTrend")
+sdLen   = input.int(33, "SD Length", group="ALMA SD SuperTrend")
+factor  = input.float(1.8, "SD Factor", group="ALMA SD SuperTrend")
+
+allowShort = input.bool(false, "Allow short on RED (else just exit long)", group="Trades")
+startDate  = input.time(timestamp("2018-01-01"), "Backtest start", group="Trades")
+
+// Risk / reward (default 1% stop : 2% target = 1:2)
+useRR = input.bool(true,  "Use fixed SL/TP (risk:reward)", group="Risk / Reward")
+slPct = input.float(1.0,  "Stop-loss %", step=0.25, group="Risk / Reward")
+tpPct = input.float(2.0,  "Take-profit %", step=0.25, group="Risk / Reward")
+
+src = close
+
+// ---------------- Schaff Trend Cycle ----------------
+// manual stoch with fixnan/nz behaviour (hold last value on zero range)
+stochHold(float x, int len) =>
+    ll = ta.lowest(x, len)
+    hh = ta.highest(x, len)
+    den = hh - ll
+    raw = den == 0 ? na : (x - ll) / den * 100.0
+    var float held = na
+    held := na(raw) ? held : raw
+    nz(held)
+
+macd = ta.ema(src, stcFast) - ta.ema(src, stcSlow)
+kStc = stochHold(macd, stcCyc)
+dStc = ta.ema(kStc, stcD1)
+kdStc = stochHold(dStc, stcCyc)
+stc = ta.ema(kdStc, stcD2)
+stc := math.max(math.min(stc, 100.0), 0.0)
+
+// ---------------- ALMA SD SuperTrend ----------------
+alma = ta.alma(src, almaLen, almaOff, almaSig)
+sd   = ta.stdev(src, sdLen)
+
+float upperBand = na
+float lowerBand = na
+int   stDir     = na
+float superT    = na
+
+ub = alma + factor * sd
+lb = alma - factor * sd
+prevUB = nz(upperBand[1], ub)
+prevLB = nz(lowerBand[1], lb)
+upperBand := ub < prevUB or close[1] > prevUB ? ub : prevUB
+lowerBand := lb > prevLB or close[1] < prevLB ? lb : prevLB
+prevST = superT[1]
+if na(sd[1])
+    stDir := 1
+else if prevST == prevUB
+    stDir := close > upperBand ? -1 : 1
+else
+    stDir := close < lowerBand ? 1 : -1
+superT := stDir == -1 ? lowerBand : upperBand
+
+stRising  = superT > superT[1]
+stFalling = superT < superT[1]
+
+// ---------------- Cross within last N bars ----------------
+crossUpRecent = false
+crossDnRecent = false
+for j = 0 to crossWin - 1
+    if stc[j] > loBand and stc[j + 1] <= loBand
+        crossUpRecent := true
+    if stc[j] < upBand and stc[j + 1] >= upBand
+        crossDnRecent := true
+
+isGreen = crossUpRecent and stRising
+isRed   = crossDnRecent and stFalling
+inWindow = time >= startDate
+
+// ---------------- Orders ----------------
+if inWindow and isGreen
+    strategy.entry("Long", strategy.long)
+if inWindow and isRed
+    if allowShort
+        strategy.entry("Short", strategy.short)
+    else
+        strategy.close("Long")
+
+// Fixed risk:reward exits (1% stop : 2% target by default).
+// Long  -> stop below, target above; Short -> mirrored.
+if useRR and strategy.position_size > 0
+    avg = strategy.position_avg_price
+    strategy.exit("Long Exit", from_entry="Long", stop=avg * (1 - slPct / 100.0), limit=avg * (1 + tpPct / 100.0))
+if useRR and strategy.position_size < 0
+    avg = strategy.position_avg_price
+    strategy.exit("Short Exit", from_entry="Short", stop=avg * (1 + slPct / 100.0), limit=avg * (1 - tpPct / 100.0))
+
+// ---------------- Visuals ----------------
+plot(superT, "ALMA SD SuperTrend", color = stDir == -1 ? color.new(color.green, 0) : color.new(color.fuchsia, 0), linewidth = 2, style = plot.style_linebr)
+plotshape(isGreen, title="BUY",  style=shape.triangleup,   location=location.belowbar, color=color.new(color.green,0), size=size.small, text="BUY")
+plotshape(isRed,   title="SELL", style=shape.triangledown, location=location.abovebar, color=color.new(color.red,0),   size=size.small, text="SELL")

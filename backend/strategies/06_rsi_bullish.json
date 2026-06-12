@@ -1,0 +1,32 @@
+{
+  "id": "rsi_bullish",
+  "name": "RSI Bullish Zone",
+  "category": "Momentum",
+  "weight": 1.0,
+  "demo": true,
+  "documentation": "## RSI Bullish Zone\n\n**Criteria:** 14-period RSI is between 50 and 70.\n\nRSI above 50 indicates positive momentum (average gains exceed average losses), while keeping it below 70 avoids names that are already overbought and prone to a pullback. The 50–70 band is the \"healthy momentum\" sweet spot.\n\n**Passes when:** `RSI(14) > 50` **and** `RSI(14) < 70`",
+  "rules": {
+    "all": [
+      {
+        "left": {
+          "indicator": "rsi",
+          "period": 14
+        },
+        "op": ">",
+        "right": {
+          "value": 50
+        }
+      },
+      {
+        "left": {
+          "indicator": "rsi",
+          "period": 14
+        },
+        "op": "<",
+        "right": {
+          "value": 70
+        }
+      }
+    ]
+  }
+}

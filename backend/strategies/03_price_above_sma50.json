@@ -1,0 +1,22 @@
+{
+  "id": "price_above_sma50",
+  "name": "Above 50-Day Average",
+  "category": "Trend",
+  "weight": 1.0,
+  "demo": true,
+  "documentation": "## Above 50-Day Average\n\n**Criteria:** Latest close is above the 50-day SMA.\n\nThe 50-day SMA tracks the intermediate trend. Price above it signals that the stock is in a healthy short-to-medium-term uptrend and is often used as a dynamic support reference.\n\n**Passes when:** `Close > SMA(50)`",
+  "rules": {
+    "all": [
+      {
+        "left": {
+          "indicator": "close"
+        },
+        "op": ">",
+        "right": {
+          "indicator": "sma",
+          "period": 50
+        }
+      }
+    ]
+  }
+}

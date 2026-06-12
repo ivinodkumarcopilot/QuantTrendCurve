@@ -1,0 +1,25 @@
+{
+  "id": "stochrsi_pattern",
+  "name": "StochRSI Double Top/Bottom",
+  "category": "Pattern",
+  "weight": 1.0,
+  "demo": false,
+  "documentation": "## StochRSI Double Top / Bottom\n\nA three-state daily signal. Each colour needs **all of**: a recent Stochastic RSI double pattern **and** a confirming trend.\n\n- Green - StochRSI **double bottom** within the last ~5 trading days, **and** the stock is in an **uptrend** (EMA 9 > EMA 21), **and** the EMA-9 slope is **positive (> 0 deg)**. A bullish reversal at support within an uptrend.\n- Red - StochRSI **double top** within the last ~5 trading days, **and** the stock is in a **downtrend** (EMA 9 < EMA 21), **and** the EMA-9 slope is **negative (< 0 deg)**. A bearish reversal within a downtrend.\n- Blue - anything else. The box still shows the value.\n\n**Displayed value:** the current Stochastic RSI %K (0-100).\n\nThis uses the *uptrend regime* (EMA 9 above/below EMA 21) rather than a steep slope at the dip - matching the document's intent of 'pattern at support within an uptrend,' since a pullback naturally flattens the slope. Stochastic RSI uses standard settings (RSI 14, Stoch 14, %K 3, %D 3) on the daily timeframe. Double patterns: 20-bar window, ~5-day recency, with relaxed shape tolerances (depth_tol 18, sep 5). All values are tunable.",
+  "display": { "indicator": "stochrsi", "line": "k" },
+  "signal": {
+    "green": {
+      "all": [
+        { "left": { "indicator": "stochrsi_double", "window": 20, "recent_turn": 5, "depth_tol": 18, "sep": 5 }, "op": "==", "right": { "value": 1 } },
+        { "left": { "indicator": "ema", "period": 9 }, "op": ">", "right": { "indicator": "ema", "period": 21 } },
+        { "left": { "indicator": "ema_slope_deg", "period": 9, "lookback": 5 }, "op": ">", "right": { "value": 0 } }
+      ]
+    },
+    "red": {
+      "all": [
+        { "left": { "indicator": "stochrsi_double", "window": 20, "recent_turn": 5, "depth_tol": 18, "sep": 5 }, "op": "==", "right": { "value": -1 } },
+        { "left": { "indicator": "ema", "period": 9 }, "op": "<", "right": { "indicator": "ema", "period": 21 } },
+        { "left": { "indicator": "ema_slope_deg", "period": 9, "lookback": 5 }, "op": "<", "right": { "value": 0 } }
+      ]
+    }
+  }
+}
